@@ -10,7 +10,7 @@ import {
 } from 'lucide-react';
 
 const RDMAutotech = () => {
-  const primaryOrange = "#fd7200";
+  const primaryOrange = "#ff6b00";
 
   const industries = [
     {
